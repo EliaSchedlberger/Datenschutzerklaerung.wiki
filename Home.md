@@ -3,7 +3,7 @@ Entwickler: Elia Schedlberger
 Kontakt: elia.schedlberger@gmail.com
 
 ## 1. Einleitung
-Diese Datenschutzerklärung informiert Sie über die Art und den Umfang der Datenverarbeitung in der Android-App „aWATTar hourly“ von Max Muster. Wir legen großen Wert auf den Schutz Ihrer Privatsphäre und verarbeiten daher keine personenbezogenen Daten, es sei denn, dies ist technisch notwendig.
+Diese Datenschutzerklärung informiert Sie über die Art und den Umfang der Datenverarbeitung in der Android-App „aWATTar hourly“ von Elia Schedlberger. Wir legen großen Wert auf den Schutz Ihrer Privatsphäre und verarbeiten daher keine personenbezogenen Daten, es sei denn, dies ist technisch notwendig.
 
 ## 2. Internetzugriff
 Die App „aWATTar hourly“ greift auf das Internet zu, um aktuelle Strompreis-Daten von externen Quellen (z. B. aWATTar-API) abzurufen. Dabei werden keine personenbezogenen Daten des Nutzers erfasst oder an Dritte übermittelt.
